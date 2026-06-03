@@ -1,0 +1,33 @@
+{
+  "name": "token-budget",
+  "version": "1.0.0",
+  "description": "Hard token limits for AI agents and batch API callers. Zero dependencies.",
+  "main": "index.js",
+  "type": "commonjs",
+  "exports": {
+    ".": {
+      "require": "./index.js",
+      "import": "./index.mjs",
+      "default": "./index.js"
+    }
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "token",
+    "budget",
+    "ai",
+    "llm",
+    "agent",
+    "rate-limit",
+    "openai",
+    "anthropic",
+    "cost-control"
+  ],
+  "author": "liuxiaobai8868",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
